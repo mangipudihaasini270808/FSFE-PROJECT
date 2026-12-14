@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grievance Redressal Portal</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #F8F5EF;
+            background-image: url("watermark.png");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+            background-size: 350px;
+            color: #292929;
+            margin: 0;
+        }
+
+        header {
+            background-color: #922213;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #292929;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+            color: #E8E5DF;
+        }
+
+        section {
+            background-color: rgba(255, 255, 255, 0.90);
+            margin: 20px auto;
+            padding: 20px;
+            width: 85%;
+            max-width: 900px;
+            border: 1px solid #E8E5DF;
+            border-radius: 6px;
+        }
+
+        h2 {
+            color: #922213;
+            border-bottom: 2px solid #922213;
+            padding-bottom: 8px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0 15px;
+            border: 1px solid #aaa;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background-color: #922213;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #64170D;
+        }
+
+        footer {
+            background-color: #292929;
+            color: white;
+            text-align: center;
+            padding: 12px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: block;
+                margin: 10px;
+            }
+
+            section {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Grievance Redressal Portal</h1>
+        <p>A Platform for Student Support</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#register">Register / Login</a>
+        <a href="#grievance">Submit Grievance</a>
+    </nav>
+
+    <!-- MODULE 1: HOME -->
+    <section id="home">
+        <h2>Welcome</h2>
+
+        <p>
+            The Student Grievance Redressal Portal provides students
+            with a platform to communicate their academic and
+            campus-related concerns.
+        </p>
+
+        <h3>Objectives</h3>
+        <ul>
+            <li>Provide an easy grievance submission platform.</li>
+            <li>Improve communication with the administration.</li>
+            <li>Promote transparency and student welfare.</li>
+        </ul>
+
+        <h3>Grievance Categories</h3>
+        <ul>
+            <li>Academic Issues</li>
+            <li>Examination Issues</li>
+            <li>Infrastructure</li>
+            <li>Hostel Issues</li>
+            <li>Library Issues</li>
+            <li>Other Concerns</li>
+        </ul>
+    </section>
+
+    <!-- MODULE 2: STUDENT REGISTRATION AND LOGIN -->
+    <section id="register">
+        <h2>Student Registration</h2>
+
+        <form>
+            <label>Full Name:</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Student ID:</label>
+            <input type="text" placeholder="Enter student ID" required>
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter email" required>
+
+            <label>Password:</label>
+            <input type="password" minlength="6"
+                   placeholder="Create password" required>
+
+            <button type="submit">Register</button>
+        </form>
+
+        <h2>Student Login</h2>
+
+        <form>
+            <label>Student ID:</label>
+            <input type="text" placeholder="Enter student ID" required>
+
+            <label>Password:</label>
+            <input type="password" placeholder="Enter password" required>
+
+            <button type="submit">Login</button>
+        </form>
+    </section>
+
+    <!-- MODULE 3: GRIEVANCE SUBMISSION -->
+    <section id="grievance">
+        <h2>Submit a Grievance</h2>
+
+        <form>
+            <label>Student Name:</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Student ID:</label>
+            <input type="text" placeholder="Enter student ID" required>
+
+            <label>Grievance Category:</label>
+            <select required>
+                <option value="">Select Category</option>
+                <option>Academic Issues</option>
+                <option>Examination Issues</option>
+                <option>Infrastructure</option>
+                <option>Hostel Issues</option>
+                <option>Other</option>
+            </select>
+
+            <label>Description:</label>
+            <textarea rows="4"
+                      placeholder="Describe your grievance"
+                      required></textarea>
+
+            <button type="submit">Submit Grievance</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Student Grievance Redressal Portal</p>
+        <p>Promoting Transparency and Student Welfare</p>
+    </footer>
+
+</body>
+</html>
